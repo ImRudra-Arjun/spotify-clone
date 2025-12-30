@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  background-color: black;
+  color: white;
+}
+.home {
+  width: 25vw;
+  /* height: 90vh; */
+  background-color: rgb(30, 30, 30);
+}
+.right {
+  margin: 0.5em;
+  margin-left: 0;
+  max-height: 100vh;
+  overflow: scroll;
+  padding: 1em;
+  width: 75vw;
+  max-height: 78vh;
+
+  /* height: 90vh; */
+  background-color: rgb(30, 30, 30);
+  position: relative;
+}
+.box {
+  gap: 0.5em;
+  height: 100vh;
+}
+.home ul li {
+  gap: 0.8em;
+  width: 2em;
+}
+.home ul {
+  list-style: none;
+  padding: 0.5em;
+}
+.home ul li img {
+  margin: 0.3em;
+}
+.m-p-1 {
+  margin: 0.5em;
+  padding: 1em;
+}
+.heading img {
+  width: 2em;
+  margin: 0 1em;
+}
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  position: absolute;
+  bottom: 0;
+  gap: 1.2em;
+  font-size: 0.8em;
+}
+.footer a {
+  color: gray;
+}
+.library {
+  min-height: 60vh;
+  position: relative;
+}
+.nav button {
+  background: none;
+  width: 2.5em;
+  height: 2.5em;
+}
+.header {
+  justify-content: space-between;
+}
+.buttons button {
+  padding: 0.4em;
+  margin: 0 0.4em;
+  border-radius: 3em;
+}
+.nav button {
+  margin: 0 1em;
+  border: none;
+}
+button:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+.card {
+  width: 11vw;
+  height: 29vh;
+  padding: 0.5em;
+  background-color: rgb(43, 42, 42);
+  border-radius: 0.7em;
+  position: relative;
+  /* border: 2px solid cyan; */
+}
+.cardcontainer {
+  margin: 0.7em;
+  gap: 1em;
+  flex-wrap: wrap;
+  
+
+}
+.card > * {
+  padding-top: 0.3em;
+}
+.card img {
+  padding: 0;
+  width: 100%;
+  object-fit: contain;
+  border-radius: 0.7em;
+}
+.card p {
+  color: rgb(206, 206, 206);
+  font-weight: 100;
+  font-size: 14px;
+}
+.play {
+  position: absolute;
+  opacity: 0;
+  right: 0.8em;
+  top: 6.8em;
+  
+}
+@keyframes animateappear {
+  0%{
+    opacity: 0;
+    right: 0.8em;
+    top: 8em;
+  }
+  100%{
+    opacity: 1;
+    right: 0.8em;
+    top: 6.8em;
+  }
+}
+
+/* When card is hovered */
+.card:hover .play {
+  opacity: 1;
+  animation: animateappear 0.2s linear;
+}
+
+.card:hover {
+  cursor: pointer;
+  background-color: rgb(56, 55, 55);
+}
+.signupbtn{
+  background-color: rgb(30, 30, 30);
+  color: rgb(220, 219, 219);
+  font-weight: bold;
+  border: none;
+}
+.loginbtn{
+  width: 6em;
+  border: none;
+  color: rgb(49, 49, 49);
+  font-weight: bold;
+}
+.signupbtn:hover{
+  color: white;
+}
+.loginbtn:hover{
+  color: black;
+}
+.box{
+  position: relative;
+}
+
+.playbar{
+  background-color: #001d0c;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 68.5vw;
+  height: 10vh;
+  z-index: 10;
+}
+
+
+
+.controls{
+  gap: 2em;
+  margin-left: 2em;
+}
+.songList{
+  width: 20vw;
+}
+.x1{
+  filter: invert();
+}
+.songList{
+  margin: auto;
+}
+
+.songList ul li{
+  margin-top: 0.5em;
+  list-style-type:decimal ;
+  gap:1em;
+  font-size: 0.8em;
+  cursor: pointer;
+  padding: 1em 0;
+  width:18vw;
+  height: 5vh;
+  justify-content: space-around;
+  border: 2px solid rgb(96, 96, 96);
+  margin: 0.5em 3 em;
+  padding: 0.5em ;
+  border-radius: 0.5em;
+}
+
+.seekbar{
+  /* margin-left: 1.5em; */
+  height: 4px;
+  background: rgb(105, 105, 105);
+  width: 25%;
+  position: relative;
+  cursor: pointer;
+}
+.circle{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgb(222, 221, 221);
+  position: absolute;
+  top: -4px;
+  left: 0%;
+}
+#cover{
+  border-radius:0.5em ;
+  width: 6em;
+}
+.controls *{
+  width: 2em;
+}
+.contain{
+  justify-content: space-around;
+  gap: 2em;
+}
+.info div:nth-child(1){
+  font-size: 1.4em;
+  color: rgb(255, 255, 255);
+}
+.info div:nth-child(2){
+  font-size: 1em;
+  color: rgb(178, 178, 178);
+
+}
+.songList li.active {
+  background-color: rgb(60, 60, 60);
+}
+ul li{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.songinfo .name{
+  color: rgb(255, 255, 255);
+  font-size: 1.6em;
+}
+.songinfo .artist{
+
+  font-size: 0.8em;
+  color:rgb(178, 178, 178)
+}

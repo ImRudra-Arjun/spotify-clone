@@ -1,0 +1,8 @@
+<svg width="24" height="24" viewBox="0 0 24 24"
+     xmlns="http://www.w3.org/2000/svg">
+  <!-- right-pointing triangle -->
+  <polygon points="5,4 16,12 5,20" fill="grey"/>
+  
+  <!-- vertical bar -->
+  <rect x="16" y="4" width="3" height="16" fill="grey"/>
+</svg>

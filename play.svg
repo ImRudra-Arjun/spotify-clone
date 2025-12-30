@@ -1,0 +1,8 @@
+<svg width="48" height="48" viewBox="0 0 48 48"
+     xmlns="http://www.w3.org/2000/svg">
+  <!-- white circle -->
+  <circle cx="24" cy="24" r="22" fill="gray"/>
+
+  <!-- play triangle -->
+  <polygon points="21,16 33,24 21,32" fill="black"/>
+</svg>

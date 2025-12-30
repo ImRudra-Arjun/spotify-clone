@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Web Player : Music for Everyone</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <link rel="icon" href="favicon.ico" />
+  </head>
+  <body>
+    <div class="box flex">
+      <div class="left">
+        <div class="home m-p-1 curveedge">
+          <img src="logo.svg" alt="" />
+          <ul>
+            <li class="flex items-center">
+              <img class="curveedge" src="home.svg" alt="Home" /> Home
+            </li>
+            <li class="flex items-center">
+              <img class="curveedge" src="search.svg" alt="Search" /> Search
+            </li>
+          </ul>
+        </div>
+
+        <!-- library -->
+        <div class="library m-p-1 home curveedge">
+          <div class="flex heading items-center">
+            <img src="playlist.svg" alt="" />
+            <h2>&nbsp;Your Library</h2>
+          </div>
+          <div class="songList flex items-center">
+            <ul id="songUl">
+              <!-- <li class="flex"></li> -->
+            </ul>
+          </div>
+
+          <div class="footer m-p-1">
+            <div>
+              <a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a>
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/privacy/"
+                ><span>Privacy Center</span></a
+              >
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/legal/privacy-policy">
+                <span>Privacy Policy</span>
+              </a>
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/legal/cookies-policy/">
+                <span>Cookies</span>
+              </a>
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/legal/privacy-policy/#s3">
+                <span>About Ads</span>
+              </a>
+            </div>
+            <div>
+              <a href="https://www.spotify.com/jp/accessibility/">
+                <span>Accessibility</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- yaha pe left bnd ho rha h -->
+      </div>
+      <div class="right curveedge">
+        <div class="header flex items-center">
+          <div class="nav flex">
+            <button class="flex items-center">
+              <img src="leftarrow.svg" alt="" />
+            </button>
+            <button class="flex items-center">
+              <img src="rightarr.svg" alt="" />
+            </button>
+          </div>
+          <div class="buttons">
+            <button class="signupbtn">Sign Up</button>
+            <button class="loginbtn">Log in</button>
+          </div>
+        </div>
+
+        <div class="playlist m-p-1">
+          <h2>Spotify Playlist</h2>
+          <div class="cardcontainer flex items-center">
+
+            <div class="card" data-playlist="happyhits"></div>
+            <div class="card" data-playlist="dhurandhar"></div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- my playbar is outside box -->
+    <div class="playbar m-p-1 curveedge items-center">
+      <div class="contain flex items-center">
+        <div class="coverimg">
+          <img id="cover" src="covers/song1.png" alt="">
+        </div>
+        <div class="songinfo">
+          <div class="name"></div>
+          <div class="artist"></div>
+        </div>
+
+        <div class="controls flex justify-center">
+          <img id="prev" src="previous.svg" alt="Prev" />
+          <img id="play" src="play.svg" alt="Play" />
+          <img id="next" src="next.svg" alt="Next" />
+        </div>
+
+        <div class="seekbar">
+          <div class="circle"></div>
+        </div>
+
+        <div class="songtime"></div>
+      </div>
+    </div>
+
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
