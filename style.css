@@ -16,19 +16,16 @@ body {
 .right {
   margin: 0.5em;
   margin-left: 0;
-  max-height: 100vh;
-  overflow: scroll;
   padding: 1em;
   width: 75vw;
-  max-height: 78vh;
-
-  /* height: 90vh; */
   background-color: rgb(30, 30, 30);
-  position: relative;
+  overflow-y: auto;
 }
+
+
 .box {
   gap: 0.5em;
-  height: 100vh;
+  min-height: 100vh;
 }
 .home ul li {
   gap: 0.8em;
@@ -263,3 +260,76 @@ ul li{
   font-size: 0.8em;
   color:rgb(178, 178, 178)
 }
+
+/* media queries for screen resonsiveness */
+@media (max-width: 1024px) {
+  .home {
+    width: 30vw;
+  }
+
+  .right {
+    width: 70vw;
+  }
+
+  .card {
+    width: 18vw;
+    height: auto;
+  }
+
+  .cardcontainer {
+    justify-content: center;
+  }
+
+  .playbar {
+    width: 100vw;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .box {
+    flex-direction: column;
+  }
+
+  .home,
+  .right {
+    width: 100vw;
+  }
+
+  .home {
+    min-height: auto;
+  }
+}
+@media (max-width: 600px) {
+  .cardcontainer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+  }
+
+  .card {
+    width: 90%;
+    margin: auto;
+  }
+  #songUl li{
+    width: 20em;
+  }
+  .songList{
+        justify-content: center;
+  }
+  .footer{
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .right {
+    padding-bottom: 12vh;
+  }
+
+  .playbar {
+    height: 12vh;
+    width: 100vw;
+  }
+}
+
